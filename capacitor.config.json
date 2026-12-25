@@ -1,0 +1,15 @@
+{
+  "appId": "com.owlandoracle.app",
+  "appName": "Owl Oracle",
+  "webDir": "www",
+  "backgroundColor": "#4031b0",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": true
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#6a48e6"
+    }
+  }
+}

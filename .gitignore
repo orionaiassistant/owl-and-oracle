@@ -1,0 +1,8 @@
+node_modules/
+www/
+ios/
+build/
+*.p8
+*.p12
+*.mobileprovision
+.DS_Store
