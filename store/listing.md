@@ -30,7 +30,7 @@ No ads, no account, no subscription. What you write stays on your phone, and it 
 
 For reflection and learning. It does not replace medical, legal or financial advice.
 
-**Support URL:** the page in site/support.html, once online
-**Privacy policy URL:** the page in site/privacy.html, once online
+**Support URL:** https://owl-and-oracle.appclaudebuilding.workers.dev/support
+**Privacy policy URL:** https://owl-and-oracle.appclaudebuilding.workers.dev/privacy
 
 **Screenshots, in this order:** the living sky, a lesson playing, yoga with the wizard, the Wheel of the Year, crystals, the birth chart. Put tarot last or leave it out.

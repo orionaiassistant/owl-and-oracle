@@ -6,7 +6,7 @@ The app's screens and answers were tested in a browser with a simulated phone. *
 ## Without a Mac (recommended)
 Codemagic builds it in the cloud from GitHub and sends it to TestFlight. `codemagic.yaml` holds the recipe.
 1. The bundle ID is `com.owlandoracle.app`, set in both `capacitor.config.json` and `codemagic.yaml`. It can never change after the first upload.
-2. Put `site` online (the support email is already in it).
+2. The pages in `site` are online at https://owl-and-oracle.appclaudebuilding.workers.dev/support and https://owl-and-oracle.appclaudebuilding.workers.dev/privacy (Cloudflare Worker `owl-and-oracle`).
 3. In Codemagic: add the App Store Connect key and name it `oracle-key`, add a distribution certificate and an App Store profile, then start the build.
 4. For each later update, raise `APP_VERSION` and build again.
 
