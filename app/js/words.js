@@ -515,7 +515,7 @@ Justice|La Justicia|A Justiça|La Justice|Gerechtigkeit|La Giustizia
 The Hanged Man|El Colgado|O Enforcado|Le Pendu|Der Gehängte|L’Appeso
 Death|La Muerte|A Morte|La Mort|Der Tod|La Morte
 Temperance|La Templanza|A Temperança|Tempérance|Mäßigkeit|La Temperanza
-The Devil|El Diablo|O Diabo|Le Diable|Der Teufel|Il Diavolo
+The Chains|Las Cadenas|As Correntes|Les Chaînes|Die Ketten|Le Catene
 The Tower|La Torre|A Torre|La Maison Dieu|Der Turm|La Torre
 The Star|La Estrella|A Estrela|L’Étoile|Der Stern|La Stella
 The Moon|La Luna|A Lua|La Lune|Der Mond|La Luna

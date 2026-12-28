@@ -7,7 +7,7 @@ const SKIN = { a: ['#ffd9bd', '#f3b996'], b: ['#eebb92', '#d99a6c'], c: ['#cf956
 const ITEM = {
   bolt: () => P('M4 -34L-14 2H-2L-8 32L16 -8H3L12 -34Z', '#ffd36e') + P('M4 -34L-14 2H-2L6 -34Z', '#fff0b8'),
   trident: () => L('M0 40V-34', '#e0a63a', 5) + L('M-13 -42V-28Q-13 -18 0 -18T13 -28V-42M0 -46V-20', '#ffd36e', 5),
-  bident: () => L('M0 40V-22', '#6b5bb0', 5) + L('M-9 -42V-28Q-9 -20 0 -20T9 -28V-42', '#b9a5ff', 5),
+  key: () => L('M0 40V-22', '#ffcf4a', 5) + `<circle cx="0" cy="-32" r="9" fill="none" stroke="#ffcf4a" stroke-width="5"/>` + L('M1 36H10M1 27H8', '#ffcf4a', 5),
   scepter: () => L('M0 38V-26', '#e0a63a', 5) + O(0, -32, 8, '#ffd36e') + S4(0, -32, 5, '#fff'),
   spear: () => L('M0 42V-30', '#a4703c', 5) + P('M0 -52L9 -30H-9Z', '#dfe4ff') + P('M0 -52L9 -30H0Z', '#b3b9e8'),
   lyre: () => L('M-13 -26Q-20 0 -8 14H8Q20 0 13 -26', '#ffcf6b', 6) + L('M-13 -18H13', '#e0a63a', 4) + L('M-5 -17V12M0 -17V13M5 -17V12', '#fff', 1.6),
@@ -58,7 +58,7 @@ const GODS = {
   zeus: { n: 'Zeus', of: 'Sky and thunder', w: ['Thunder', 'The eagle', 'Justice'], s: 'b', h: '#f4f1ff', hs: 'mid', b: 'long', r: [W, W2], d: '#6a48e6', top: 'crown', item: 'bolt' },
   hera: { n: 'Hera', of: 'Marriage and queens', w: ['The peacock', 'Marriage', 'Loyalty'], s: 'a', h: '#7a4632', hs: 'long', r: ['#c9a2ff', '#a478ec'], d: '#ffd36e', top: 'diadem', item: 'scepter', back: fan },
   poseidon: { n: 'Poseidon', of: 'The sea and earthquakes', w: ['The sea', 'Horses', 'Earthquakes'], s: 'b', h: '#5aa7c9', hs: 'mid', b: 'full', r: ['#5fd0c8', '#35a39f'], d: '#2f74c8', top: 'crown', item: 'trident' },
-  hades: { n: 'Hades', of: 'The underworld', w: ['The unseen', 'Cerberus', 'Hidden riches'], s: 'g', h: '#2e2656', hs: 'mid', b: 'short', r: ['#5a4aa6', '#41347f'], d: '#8a4bb0', top: 'dark', item: 'bident' },
+  hades: { n: 'Hades', of: 'The underworld', w: ['The unseen', 'Cerberus', 'Hidden riches'], s: 'g', h: '#2e2656', hs: 'mid', b: 'short', r: ['#5a4aa6', '#41347f'], d: '#8a4bb0', top: 'dark', item: 'key' },
   demeter: { n: 'Demeter', of: 'Harvest', w: ['Grain', 'Seasons', 'Care'], s: 'b', h: '#c98a3a', hs: 'long', r: ['#8fcf8a', '#5fa864'], d: '#ffd36e', top: 'flowers', item: 'wheat' },
   hestia: { n: 'Hestia', of: 'The hearth', w: ['Home', 'Fire', 'Welcome'], s: 'c', h: '#5b3626', hs: 'long', r: ['#ffb48a', '#e8895e'], top: 'veil', v: '#fff3e0', v2: '#ecd9bd', item: 'flame' },
   athena: { n: 'Athena', of: 'Wisdom and strategy', w: ['The owl', 'Olive trees', 'Weaving'], s: 'a', h: '#6b4433', hs: 'long', r: [W, W2], d: '#8d93c4', top: 'helmet', item: 'spear', left: 'laurel' },

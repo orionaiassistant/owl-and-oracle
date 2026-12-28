@@ -215,7 +215,7 @@ const paths = [
   ['x','Walk the whole journey','majors'],
   ['c','Act one: the world outside','From The Magician to The Chariot, the traveler meets teachers, parents, love and ambition.','pic:km1,km3,km7'],
   ['c','Act two: the world inside','From Strength to Temperance, the traveler turns inward and learns patience, honesty and letting go.','pic:km8,km9,km13','Death almost never means a death. It is the end of a chapter that makes room for the next.'],
-  ['c','Act three: becoming whole','From The Devil to The World, old structures fall and light returns: Star, Moon, Sun.','pic:km16,km17,km19'],
+  ['c','Act three: becoming whole','From The Chains to The World, old structures fall and light returns: Star, Moon, Sun.','pic:km16,km17,km19'],
   ['o','Tap these in journey order',['km0','km9','km16','km21'],'He sets out, turns inward, sees the old walls fall and arrives.'],
   ['you'],
   ['q','The Death card usually points to…',['a death','an ending that makes room'],1,'It is about change, and it is often a relief.']],

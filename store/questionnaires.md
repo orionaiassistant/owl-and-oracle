@@ -9,6 +9,6 @@ Everything else stays on the phone and is not collected.
 
 **Encryption:** No non-exempt encryption (set ITSAppUsesNonExemptEncryption to NO in Info.plist).
 
-**Age rating:** answer honestly. Points to think about: tarot art includes Death, The Devil and swords (mild fantasy themes), and lessons touch on grief and wellbeing. There is no gambling and no web browsing. Say no to user-generated content and messaging: people cannot see or contact each other.
+**Age rating:** answer honestly. Points to think about: tarot art includes Death and swords (mild fantasy themes), and lessons touch on grief and wellbeing. There is no gambling and no web browsing. Say no to user-generated content and messaging: people cannot see or contact each other.
 
 **Content rights:** art, music, interface sounds and text were made for this app. The guiding voices, breath, bowl and nature recordings are CC0 or public domain works by other people, named in the app under Practice > Whose voices are these? Wikipedia summaries are shown with a link and CC BY-SA credit, only when looked up. The astronomy library (MIT) and the fonts Fredoka and Nunito (Open Font License) allow this use. Keep their license files.

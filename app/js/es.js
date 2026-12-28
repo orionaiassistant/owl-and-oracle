@@ -3385,11 +3385,11 @@ Wands bring the spark|Bastos trae la chispa
 Pentacles bring the patience|Pentáculos trae la paciencia
 Together, something real|Juntos, algo real
 The cards people fear|Las cartas que asustan
-Death almost never means a death. It speaks of an ending that makes room. The Tower is a truth that falls fast. The Devil is a chain you could take off.|La Muerte casi nunca habla de una muerte. Habla de un final que deja espacio. La Torre es una verdad que cae de golpe. El Diablo es una cadena que podrías quitarte.
-Look closely at the Devil in the 1909 deck. The chains around the two people are loose. They could lift them off. Look at Death, and there is a sunrise in the distance. The artist hid the kind answer in the picture. When a hard card comes, search for what is already changing.|Mira de cerca al Diablo en la baraja de 1909. Las cadenas de las dos personas están flojas. Podrían quitárselas. Mira a la Muerte: al fondo sale el Sol. La artista escondió la respuesta amable en el dibujo. Cuando llegue una carta difícil, busca lo que ya está cambiando.
+Death almost never means a death. It speaks of an ending that makes room. The Tower is a truth that falls fast. The Chains are ones you could take off.|La Muerte casi nunca habla de una muerte. Habla de un final que deja espacio. La Torre es una verdad que cae de golpe. Las Cadenas son de las que podrías quitarte.
+Older decks call card fifteen the Devil. Even there, the chains around the two people are loose enough to lift off. Look at Death, and there is a sunrise in the distance. The artist hid the kind answer in the picture. When a hard card comes, search for what is already changing.|Las barajas antiguas llaman a la carta quince el Diablo. Incluso ahí, las cadenas de las dos personas están tan flojas que podrían quitárselas. Mira a la Muerte: al fondo sale el Sol. La artista escondió la respuesta amable en el dibujo. Cuando llegue una carta difícil, busca lo que ya está cambiando.
 The Tower: a truth arrives quickly|La Torre: una verdad llega de golpe
 Death: an ending that makes room|La Muerte: un final que deja espacio
-The Devil: a chain you can remove|El Diablo: una cadena que puedes quitar
+The Chains: looser than they look|Las Cadenas: más flojas de lo que parecen
 You may read without reversals|Puedes leer sin invertidas
 Many fine readers keep every card upright. All 78 already hold light and shadow. Reversals add detail, but they are a choice, not a law.|Muchos buenos lectores dejan todas las cartas derechas. Las 78 ya tienen luz y sombra. Las invertidas añaden detalle, pero son una elección, no una ley.
 If you use them, try one simple rule at first: the same meaning, but turned inward or still on its way. The Star upright is hope you can see. Reversed, it is hope that has gone quiet and needs a little care. Decide before you shuffle, so the reading stays honest.|Si las usas, empieza con una regla sencilla: el mismo significado, pero hacia adentro o todavía en camino. La Estrella derecha es esperanza a la vista. Invertida, es una esperanza que se ha callado y necesita cuidado. Decide antes de mezclar, para que la lectura sea honesta.
@@ -5083,7 +5083,7 @@ The oldest full version is the Homeric Hymn to Demeter. In Greece the resting se
 The pomegranate|La granada
 Zeus arranged her return, but she had eaten pomegranate seeds below. So she spends part of each year in each world.|Zeus arregló su regreso, pero ella había comido semillas de granada allá abajo. Por eso pasa una parte del año en cada mundo.
 The hymn says one third of the year below and two thirds above. Later writers made it half and half.|El himno habla de un tercio del año abajo y dos tercios arriba. Escritores posteriores lo dejaron mitad y mitad.
-Hades is not the devil|Hades no es el diablo
+Hades was not a villain|Hades no era un villano
 Hades was stern and fair. He ruled the dead, but he was not evil, and he rarely left home.|Hades era severo y justo. Gobernaba a los muertos, pero no era malvado, y casi nunca salía de casa.
 People avoided his name. They called him Plouton, the rich one, because seeds and metals come from under the ground. The Romans made that Pluto.|La gente evitaba su nombre. Lo llamaban Plutón, el rico, porque las semillas y los metales vienen de debajo de la tierra. Los romanos se quedaron con ese nombre.
 The secret at Eleusis|El secreto de Eleusis
@@ -7418,7 +7418,7 @@ Act two: the world inside|Segundo acto: el mundo de dentro
 From Strength to Temperance, the traveler turns inward and learns patience, honesty and letting go.|De la Fuerza a la Templanza, el viajero mira hacia dentro y aprende paciencia, sinceridad y a soltar.
 Death almost never means a death. It is the end of a chapter that makes room for the next.|La Muerte casi nunca significa una muerte. Es el final de un capítulo que deja sitio al siguiente.
 Act three: becoming whole|Tercer acto: volverse entero
-From The Devil to The World, old structures fall and light returns: Star, Moon, Sun.|Del Diablo al Mundo caen viejas estructuras y vuelve la luz: Estrella, Luna, Sol.
+From The Chains to The World, old structures fall and light returns: Star, Moon, Sun.|De Las Cadenas al Mundo caen viejas estructuras y vuelve la luz: Estrella, Luna, Sol.
 The Fool's journey in four cards|El viaje del Loco en cuatro cartas
 He sets out, turns inward, sees the old walls fall and arrives.|Sale, mira hacia dentro, ve caer los viejos muros y llega.
 Numbers in the cards|Los números en las cartas
@@ -7584,7 +7584,7 @@ Look honestly at what has a hold on you. The chains are looser than they look.|M
 Loosening a habit, or seeing a pattern clearly.|Aflojar un hábito, o ver claro un patrón.
 attachment, desire, shadow|apego, deseo, sombra
 What do I keep choosing that I do not want?|¿Qué sigo eligiendo aunque no lo quiero?
-Two figures loosely chained below a horned one: bondage we could step out of.|Dos figuras con cadenas flojas bajo un ser con cuernos: una atadura de la que podríamos salir.
+An open door and a broken chain: something that we could step out of.|Una puerta abierta y una cadena rota: algo de lo que podríamos salir.
 A false structure gives way. It is startling, and it clears the ground.|Una estructura falsa cede. Sobresalta, y despeja el terreno.
 Bracing against a needed change, or a crisis softened.|Resistirse a un cambio necesario, o una crisis suavizada.
 upheaval, revelation, release|sacudida, revelación, liberación
